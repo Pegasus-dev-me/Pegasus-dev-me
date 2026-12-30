@@ -1,16 +1,39 @@
-## Hi there 👋
+# 🪽 Pegasus
 
-<!--
-**Pegasus-dev-me/Pegasus-dev-me** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="pegasus-banner.png" width="100%" alt="Pegasus Developer Banner">
+</p>
 
-Here are some ideas to get you started:
+<h3 align="center">Open Source Developer</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Building a Smarter, More Open Future.
+</p>
+
+<p align="center">
+  <b>Rust • AI • Security • Systems Engineering • Open Source</b>
+</p>
+
+---
+
+### About Me
+
+I'm Pegasus, an open-source developer interested in building reliable software, intelligent systems, and powerful developer tools.
+
+### Areas of Interest
+
+- Rust & Systems Programming
+- Artificial Intelligence & LLMs
+- Software Architecture
+- Cybersecurity
+- Developer Tools & Automation
+
+### My Philosophy
+
+**Dream Big. Build Smart. Share Openly.**
+
+---
+
+<p align="center">
+  <i>Code • Contribute • Collaborate</i>
+</p>
