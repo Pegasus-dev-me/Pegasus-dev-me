@@ -1,7 +1,7 @@
 # 🪽 Pegasus
 
 <p align="center">
-  <img src="pegasus-banner.png" width="100%" alt="Pegasus Developer Banner">
+  <img src="Pegasus_ Code, Contribute, Collaborate.png" width="100%" alt="Pegasus Developer Banner">
 </p>
 
 <h3 align="center">Open Source Developer</h3>
